@@ -1,7 +1,7 @@
 // ============================================================
-//  Tony Evans portfolio. Edit only this file.
-//  Anything in [BRACKETS] is a prompt. A bracketed link hides its button until you fix it.
-// ============================================================
+ // Jiyuan (Maxwell) Xin - Professional Portfolio
+ // ============================================================
+
 window.PROFILE = {
   "theme": {
     "dark": "#04101D",
@@ -9,177 +9,198 @@ window.PROFILE = {
     "soft": "#F2F3F5",
     "accent": "#DDDE34"
   },
-  "name": "Tony Evans",
-  "title": "Cybersecurity Instructor | GRC | Security Awareness | CRISC",
-  "location": "Lithonia, GA",
-  "tagline": "I teach and mentor the next generation of cybersecurity professionals while managing Governance, Risk, and Compliance (GRC) initiatives, including security awareness programs, Data Loss Prevention (DLP) monitoring, and third-party vendor risk assessments.",
+  "name": "Jiyuan (Maxwell) Xin",
+
+  "title": "Business Analytics | Finance | Business Strategy | Technology",
+
+  "location": "Atlanta, GA",
+
+  "tagline": "I combine business knowledge, financial analysis, and technology to solve real-world problems, improve business operations, and support data-driven decision-making.",
+
   "links": {
-    "email": "tonyaevansjr@gmail.com",
+    "email": "maxwellxin1999@gmail.com",
     "github": "",
-    "linkedin": "https://www.linkedin.com/in/tonyaevansjr/"
+    "linkedin": "www.linkedin.com/in/jiyuan-xin/"
   },
-  "aboutHeadline": "",
+  "aboutHeadline": "Connecting Business, Data, and Technology",
   "about": [
-    "As an Information Security Analyst Consultant, I have achieved a 98% client satisfaction rate managing compliance initiatives across SOC 2, ISO 27001, PCI DSS, and HIPAA frameworks. I have also successfully reduced phishing susceptibility by 70% through strategic awareness campaigns.",
-    "My role as a Cybersecurity Instructor allows me to shape the next generation of security professionals, achieving an 80% certification pass rate and 95% retention through innovative, hands-on teaching methods."
+     "My academic background combines finance and business analytics. I studied Finance at the University of Connecticut and Business Analytics at Emory University's Goizueta Business School, where I developed practical skills in data analysis, programming, machine learning, and business strategy.",
+  
+     "Through my professional experience in finance, supply chain management, auditing, and business operations, I have learned how to approach business problems from both analytical and operational perspectives.",
+
+     "I enjoy working with data, exploring new technologies, and finding practical ways to improve business performance. My goal is to turn complex information into meaningful insights that help businesses make better decisions."
   ],
   "projects": [
     {
-      "name": "Governance Program Design",
-      "lane": "Govern",
-      "summary": "Group capstone (with Adepoju and Awoye): a security governance program for a case-study company, covering the problem statement, scope, vision and mission, and current state.",
+      "name": "Final Choose your own advanture",
+      "lane": "Coding",
+      "summary": "ement, scope, vision and mission, and current state.",
       "files": [
         {
-          "label": "Final paper",
-          "url": "https://drive.google.com/file/d/1im3WNLGuKB_MUP2s6ZgdNo-ScmYR2xwz/view?usp=sharing"
+          "label": "Final Submission",
+          "url": "https://drive.google.com/file/d/1KkQZSJWRgGxwLnCcO_mdaFtpYtadkF2e/view?usp=sharing"
         }
       ]
     },
-    {
-      "name": "Risk Asset Inventory",
-      "lane": "Govern",
-      "summary": "An asset inventory report that lists each asset with its sensitive data types, owner, importance, and recovery time objective.",
-      "tools": [
-        "Clearwater IRM"
-      ],
-      "files": [
-        {
-          "label": "Inventory report",
-          "url": "https://drive.google.com/file/d/1DGfgqQlYCwd3keW1hbxJiGiOljsySvRg/view"
-        }
-      ]
-    },
-    {
-      "name": "Risk Asset Table",
-      "lane": "Govern",
-      "summary": "Ranking tables for a risk management project: a listing of information assets and a weighted ranking of each one.",
-      "tools": [
-        "Clearwater IRM"
-      ],
-      "files": [
-        {
-          "label": "Asset tables",
-          "url": "https://docs.google.com/document/d/1bZjeDlhvP7Kj0Xs05UIOL4mpUtB-NocV/view"
-        }
-      ]
-    },
-    {
-      "name": "Risk Response",
-      "lane": "Govern",
-      "summary": "A risk response report with add-or-enhance control actions, covering the data leakage threat to a web server and a control to lock down external ports.",
-      "tools": [
-        "Clearwater IRM"
-      ],
-      "files": [
-        {
-          "label": "Response report",
-          "url": "https://drive.google.com/file/d/1mkx4nUKaBv3KwKhzQAuSh4gxZaDPdwy3/view"
-        }
-      ]
-    },
-    {
-      "name": "Security Services Plan",
-      "lane": "Govern",
-      "summary": "A memo to the CIO that plans a security services directory for a case-study company, listing each service with its frequency, cost, and business justification.",
-      "files": [
-        {
-          "label": "Memo",
-          "url": "https://drive.google.com/file/d/1e555sQMWvx8F8Gn64s0cWiYGmjL2_La1/view"
-        }
-      ]
-    }
+    
   ],
   "experience": [
     {
-      "role": "GRC Analyst",
-      "org": "Segal",
-      "dates": "12/2024 – 06/2025",
+      "role": "Finance Intern",
+      "org": "Unity For Equality",
+      "dates": "[DATES]",
       "points": [
-        "Monitored Forcepoint DLP logs to identify, investigate, and escalate data loss incidents and report DLP metrics to leadership, supporting CSIRT incident response coordination.",
-        "Performed and documented recurring user and privileged-access reviews under the minimum necessary principle and supported the Access Management program.",
-        "Maintained the risk register and tracked risk exceptions and risk acceptances in Excel, and configured reports in ServiceNow to support audit and compliance reporting.",
-        "Supported the Vendor Risk Management program by conducting 20+ third-party vendor risk assessments and due diligence reviews, evaluating SOC reports, penetration test summaries, and business continuity documentation, and delivering risk-based recommendations to stakeholders.",
-        "Supported audit readiness for third-party audits and assessments (SOC 1 and SOC 2 readiness and support with Myna Partners, HIPAA Security Rule, NIST CSF, NYSDFS 23 NYCRR 500, DOL Cybersecurity Guidelines), collecting, organizing, and tracking audit evidence in Excel and reporting remediation status to senior leadership.",
-        "Maintained security policy and procedure documentation, managed the KnowBe4 phishing simulation and awareness program for 200+ employees (reducing click rates by 70%), and wrote weekly awareness content for the internal circular."
+        "Supported financial research, reporting, and organizational decision-making.",
+        "Worked with financial information to better understand organizational performance.",
+        "Developed practical experience in financial analysis and nonprofit business operations."
       ]
     },
+
     {
-      "role": "Cybersecurity Instructor",
-      "org": "Chattahoochee Technical College",
-      "dates": "05/2023 – Present",
+      "role": "Financial and Supply Chain Assistant",
+      "org": "LETYMES INC",
+      "dates": "[DATES]",
       "points": [
-        "Designed and delivered online curriculum for 240+ students annually across 7 courses per semester in Blackboard LMS.",
-        "Teach Security Policies and Procedures covering SOX, GDPR, CIS Controls, and COBIT, with students writing policies, creating risk registers, and completing hands-on projects for a mock company (Chatt Tech Bank).",
-        "Mentored 240+ students in career development, certification prep, and cybersecurity skills; managed the peer tutoring program."
+        "Supported financial and supply chain operations through data organization and business analysis.",
+        "Assisted with inventory-related information, operational reporting, and financial documentation.",
+        "Developed an understanding of the relationship between supply chain efficiency and financial performance."
       ]
     },
+
     {
-      "role": "Adjunct Computer Information Systems Instructor",
-      "org": "Strayer University",
-      "dates": "01/2026 – Present",
+      "role": "Audit Intern",
+      "org": "China Merchants Bank",
+      "dates": "[DATES]",
       "points": [
-        "Teach undergraduate Computer Information Systems courses in a hybrid model, leading 11 weekly in-person sessions and managing online coursework in Canvas LMS.",
-        "Design curriculum integrating information technology, cybersecurity, and computer systems concepts, and provide individualized feedback to support student retention and success."
+        "Assisted with auditing activities and financial documentation reviews.",
+        "Supported the organization and analysis of financial records.",
+        "Gained practical exposure to internal controls, financial risk, and banking operations."
       ]
     },
+
     {
-      "role": "Information Security Analyst",
-      "org": "Square",
-      "dates": "11/2021 – 05/2023",
+      "role": "Financial Intern",
+      "org": "Blue Ocean Private Financing",
+      "dates": "[DATES]",
       "points": [
-        "Developed executive dashboards, KPI reports, and leadership presentations that turned cybersecurity metrics, vulnerability remediation trends, audit findings, and risk data into insights for security program decisions.",
-        "Reduced bug resolution time by 85% by documenting critical issues, filing detailed Jira tickets, and collaborating with IT teams on fixes."
+        "Supported financial research and investment-related analysis.",
+        "Assisted with collecting and organizing market and financial information.",
+        "Developed practical knowledge of private financing and business valuation."
       ]
     },
+
     {
-      "role": "Athletic Marketing Intern",
-      "org": "Kennesaw State University Athletics",
-      "dates": "01/2020 – 05/2020",
+      "role": "Management Trainee",
+      "org": "Huashang Huitong",
+      "dates": "[DATES]",
       "points": [
-        "Created and modified content in Adobe Photoshop to promote in-game activities, and managed B2B and B2C marketing projects for the Athletic Marketing Director.",
-        "Executed promotional and sporting events under budget and increased game-day attendance by 80%."
+        "Gained experience in business management and operational processes.",
+        "Supported business research and organizational activities.",
+        "Developed communication, teamwork, and problem-solving skills."
+      ]
+    },
+
+    {
+      "role": "Marketing Service Intern",
+      "org": "CRRC",
+      "dates": "[DATES]",
+      "points": [
+        "Supported marketing research and business development activities.",
+        "Assisted with market information collection and business documentation.",
+        "Gained exposure to industrial markets and international business operations."
       ]
     }
   ],
   "certifications": [
-    {
-      "name": "Certified in Risk and Information Systems Control (CRISC), ISACA, 10/2026"
+     {
+      "name": "Bloomberg Market Concepts (BMC)"
     },
     {
-      "name": "Certified in Cybersecurity (CC), ISC2, 08/2024"
+      "name": "Python and SQL Coursework, Coursera"
     },
     {
-      "name": "Microsoft Azure Fundamentals (AZ-900), Microsoft, 02/2024"
-    },
-    {
-      "name": "CompTIA Security+, CompTIA, 05/2023"
+      "name": "Diversity Leadership, University of Connecticut"
     }
   ],
+  
   "skills": [
-    {
-      "group": "Areas of expertise",
+     {
+      "group": "Programming and Data Analytics",
       "items": [
-        "Security Awareness",
-        "Information Security",
-        "Risk Management",
-        "Cybersecurity Education",
-        "Phishing Awareness",
-        "Data Loss Prevention",
-        "Policy Development",
-        "Security Questionnaires"
+        "Python",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "Machine Learning",
+        "Statistical Analysis",
+        "Data Cleaning",
+        "Natural Language Processing"
+      ]
+    },
+
+    {
+      "group": "Business Intelligence and Visualization",
+      "items": [
+        "Microsoft Excel",
+        "Power BI",
+        "Tableau",
+        "Alteryx",
+        "Microsoft Access",
+        "Oracle BI",
+        "Data Visualization"
+      ]
+    },
+
+    {
+      "group": "Finance and Business",
+      "items": [
+        "Financial Analysis",
+        "Financial Modeling",
+        "Market Research",
+        "Business Strategy",
+        "Supply Chain Management",
+        "Risk Analysis",
+        "Competitive Analysis",
+        "Business Operations"
+      ]
+    },
+
+    {
+      "group": "Enterprise and Financial Tools",
+      "items": [
+        "Bloomberg Terminal",
+        "Oracle HFM",
+        "Essbase",
+        "AuditBoard"
+      ]
+    },
+
+    {
+      "group": "Professional Skills",
+      "items": [
+        "Problem Solving",
+        "Critical Thinking",
+        "Leadership",
+        "Project Management",
+        "Communication",
+        "Cross-Cultural Collaboration",
+        "English",
+        "Mandarin Chinese"
       ]
     }
   ],
+
   "education": [
-    {
-      "name": "Master of Science in Cybersecurity",
-      "org": "Kennesaw State University",
-      "dates": "08/2021 – 07/2022"
+   {
+      "name": "Master of Science in Business Analytics",
+      "org": "Emory University - Goizueta Business School",
+      "dates": "2024 - 2026"
     },
+
     {
-      "name": "Bachelor of Business in Marketing",
-      "org": "Kennesaw State University",
-      "dates": "01/2017 – 07/2020"
+      "name": "Bachelor of Science in Business - Finance",
+      "org": "University of Connecticut",
+      "dates": "[START YEAR] - [GRADUATION YEAR]"
     }
   ]
 };
